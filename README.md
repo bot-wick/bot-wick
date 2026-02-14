@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🤖 Check [ya-agent-sdk](https://github.com/Wh1isper/ya-agent-sdk) for more details.\
+🤖 Check [ya-agent-sdk](https://github.com/Wh1isper/ya-agent-sdk) for more details.
