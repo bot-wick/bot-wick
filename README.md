@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🤖 Check [ya-mono](https://github.com/Wh1isper/ya-mono) for more details.
+By [Wh1isper](https://github.com/Wh1isper/)
